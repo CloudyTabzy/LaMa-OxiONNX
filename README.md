@@ -265,7 +265,7 @@ these by ±20%; parallel node time sums above the ~3.5 s wall clock):
 │   └── MODIFICATIONS.md        the fork record: changes, impacts, reverts
 ├── docs/
 │   ├── OXIONNX_REPORT.md       evaluation + optimisation + correctness audit (§10)
-│   ├── ORT_STRATEGIES.md       audit of onnxruntime-main: adopted / rejected / v2
+│   ├── ORT_STRATEGIES.md       audit of the ONNX Runtime source: adopted / rejected / v2
 │   ├── GIMP_NOTES.md           GIMP-side lessons (adopted from the ORT plug-in repo)
 │   └── RELEASING.md            how releases and the model asset are cut
 └── test_data/                  six input fixtures (generated outputs gitignored)

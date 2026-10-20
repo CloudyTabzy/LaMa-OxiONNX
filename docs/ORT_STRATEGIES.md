@@ -1,9 +1,10 @@
 # ONNX Runtime strategies, audited against the LaMa worker
 
-A read of `C:\Dev\GIMP_Native_Plugin\onnxruntime-main` hunting for techniques
-that apply to our vendored-OxiONNX worker, with a verdict per technique:
-**adopted**, **already had it**, **rejected** (with the measurement that
-rejected it), or **v2**. File references are to the ORT tree; "ours" means
+A read of the ONNX Runtime source tree (upstream
+<https://github.com/microsoft/onnxruntime>, `onnxruntime/` subdir) hunting for
+techniques that apply to our vendored-OxiONNX worker, with a verdict per
+technique: **adopted**, **already had it**, **rejected** (with the measurement
+that rejected it), or **v2**. File references are to the ORT tree; "ours" means
 `vendor/oxionnx` or the worker.
 
 **Status (2026-09-15):** the two adopted fusions shipped with the fork (see
