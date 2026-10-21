@@ -391,7 +391,7 @@ removed from this plug-in.
 The relevant learnings and the correct approach (uniform detail
 transfer without selection boundary) are documented in:
 
-`C:\Dev\GIMP_Native_Plugin\GOAL-Detail-Enhance-Plugin.md`
+`C:\Dev\GIMP_Native_Plugin\Docs\GOAL-Detail-Enhance-Plugin.md`
 
 That file is the spec for a future standalone "Detail Enhance..."
 filter plug-in. The whole `RealEsrganUpscaler` class, the DAT model,
@@ -402,6 +402,12 @@ project's source tree.
 filter is **not part of this project** — it belongs to a separate
 project that was never started. The path above is external to the
 repo and may not exist on disk.)
+
+**Update 2026-10-21:** the spec still exists at the path above, and
+the DAT checkpoint it needs was kept — it is now at
+`C:\Dev\GIMP_Native_Plugin\DAT-models\DAT_x4.pth` (see
+`DAT-models/README.md`). The exported `dat_x4.onnx` and the export
+script are gone; the spec documents how to regenerate them.
 
 ---
 
